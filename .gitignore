@@ -1,0 +1,44 @@
+# Secrets & API Keys
+rag_building/config_settings/settings.py
+.env
+.env.local
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Virtual Environments
+RAGVENV/
+ragvenv/
+venv/
+.venv/
+env/
+
+# Python Cache & Artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+
+# Local Vector Databases & Uploads
+chroma_db/
+uploads/
+
+# Node.js & Frontend Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.npm/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
